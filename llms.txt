@@ -1,0 +1,13 @@
+# asEmbodiedAISyst
+
+> Open projects of asEmbodiedAISyst on embodied AI hardware. This file is the entry point for language models; each project keeps its own llms.txt with links to the Markdown source of every documentation page.
+
+## Projects
+
+- [asFinger](https://asembodiedaisyst.github.io/asFinger/llms.txt): A parametric push rod with a phone as the wrist camera, for a robot arm or a human hand. One JSON config becomes printable STL files, a MuJoCo model and a web editor. This link is the project's llms.txt (English and Chinese pages).
+- [asFinger, all pages in one file](https://asembodiedaisyst.github.io/asFinger/llms-full.txt): The complete documentation of asFinger as one Markdown file.
+
+## Links
+
+- [asFinger website](https://asembodiedaisyst.github.io/asFinger/): Landing page, web editor and documentation.
+- [asFinger source](https://github.com/asEmbodiedAISyst/asFinger): The repository, with AGENTS.md for coding agents.
