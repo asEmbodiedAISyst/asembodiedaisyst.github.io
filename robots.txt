@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://asembodiedaisyst.github.io/asFinger/sitemap-index.xml
